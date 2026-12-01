@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35678929/README.md)
 # Cyber Secured India Internship — Durgaprasad Veesam
 
 **Intern:** Veesam Durgaprasad | B.Tech CSE (2024) | Hyderabad, India

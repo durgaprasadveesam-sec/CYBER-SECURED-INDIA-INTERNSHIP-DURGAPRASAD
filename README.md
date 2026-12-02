@@ -11,7 +11,6 @@ This repository documents every assignment completed during the internship — f
 ## 📂 Repository Structure
 
 ```
-screenshots/
 ├── Assignment-01-Cisco-Intro-Networking-Basics-Bandit/
 ├── Assignment-02-AI-Agent-Prompt-Injection/
 ├── Assignment-03-Recon-OSINT-TryHackMe/

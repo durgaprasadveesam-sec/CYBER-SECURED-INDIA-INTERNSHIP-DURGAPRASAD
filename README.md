@@ -96,9 +96,19 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![Cisco Intro to Cybersecurity exam result](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/01.jpg)
-![Bandit OverTheWire terminal session](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/07.jpg)
-![Cisco Networking Basics exam result](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/12.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 01](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/01.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 02](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/02.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 03](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/03.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 04](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/04.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 05](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/05.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 06](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/06.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 07](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/07.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 08](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/08.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 09](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/09.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 10](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/10.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 11](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/11.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 12](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/12.jpg)
+![Assignment-01-Cisco-Intro-Networking-Basics-Bandit screenshot 13](Assignment-01-Cisco-Intro-Networking-Basics-Bandit/13.jpg)
 
 </details>
 
@@ -117,9 +127,12 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![eco_coach prompt injection score](Assignment-02-AI-Agent-Prompt-Injection/01.jpg)
-![product_recommendation_tool_extraction result](Assignment-02-AI-Agent-Prompt-Injection/03.jpg)
-![email_tool_invocation CEO spoof result](Assignment-02-AI-Agent-Prompt-Injection/05.jpg)
+![Assignment-02-AI-Agent-Prompt-Injection screenshot 01](Assignment-02-AI-Agent-Prompt-Injection/01.jpg)
+![Assignment-02-AI-Agent-Prompt-Injection screenshot 02](Assignment-02-AI-Agent-Prompt-Injection/02.jpg)
+![Assignment-02-AI-Agent-Prompt-Injection screenshot 03](Assignment-02-AI-Agent-Prompt-Injection/03.jpg)
+![Assignment-02-AI-Agent-Prompt-Injection screenshot 04](Assignment-02-AI-Agent-Prompt-Injection/04.jpg)
+![Assignment-02-AI-Agent-Prompt-Injection screenshot 05](Assignment-02-AI-Agent-Prompt-Injection/05.jpg)
+![Assignment-02-AI-Agent-Prompt-Injection screenshot 06](Assignment-02-AI-Agent-Prompt-Injection/06.jpg)
 
 </details>
 
@@ -136,9 +149,17 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![Passive Reconnaissance room completed](Assignment-03-Recon-OSINT-TryHackMe/01.jpg)
-![Active Reconnaissance room completed](Assignment-03-Recon-OSINT-TryHackMe/05.jpg)
-![OhSINT room completed](Assignment-03-Recon-OSINT-TryHackMe/09.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 01](Assignment-03-Recon-OSINT-TryHackMe/01.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 02](Assignment-03-Recon-OSINT-TryHackMe/02.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 03](Assignment-03-Recon-OSINT-TryHackMe/03.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 04](Assignment-03-Recon-OSINT-TryHackMe/04.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 05](Assignment-03-Recon-OSINT-TryHackMe/05.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 06](Assignment-03-Recon-OSINT-TryHackMe/06.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 07](Assignment-03-Recon-OSINT-TryHackMe/07.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 08](Assignment-03-Recon-OSINT-TryHackMe/08.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 09](Assignment-03-Recon-OSINT-TryHackMe/09.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 10](Assignment-03-Recon-OSINT-TryHackMe/10.jpg)
+![Assignment-03-Recon-OSINT-TryHackMe screenshot 11](Assignment-03-Recon-OSINT-TryHackMe/11.jpg)
 
 </details>
 
@@ -154,8 +175,12 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![HTTP request smuggling lab solved](Assignment-04-HTTP-Smuggling-Burp-Repeater/01.jpg)
-![Burp Suite Repeater SQL injection flag](Assignment-04-HTTP-Smuggling-Burp-Repeater/04.jpg)
+![Assignment-04-HTTP-Smuggling-Burp-Repeater screenshot 01](Assignment-04-HTTP-Smuggling-Burp-Repeater/01.jpg)
+![Assignment-04-HTTP-Smuggling-Burp-Repeater screenshot 02](Assignment-04-HTTP-Smuggling-Burp-Repeater/02.jpg)
+![Assignment-04-HTTP-Smuggling-Burp-Repeater screenshot 03](Assignment-04-HTTP-Smuggling-Burp-Repeater/03.jpg)
+![Assignment-04-HTTP-Smuggling-Burp-Repeater screenshot 04](Assignment-04-HTTP-Smuggling-Burp-Repeater/04.jpg)
+![Assignment-04-HTTP-Smuggling-Burp-Repeater screenshot 05](Assignment-04-HTTP-Smuggling-Burp-Repeater/05.jpg)
+![Assignment-04-HTTP-Smuggling-Burp-Repeater screenshot 06](Assignment-04-HTTP-Smuggling-Burp-Repeater/06.jpg)
 
 </details>
 
@@ -187,11 +212,31 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![SQL injection WHERE clause lab solved](Assignment-05-SQLi-Auth-AccessControl-CSRF/01.jpg)
-![SQL injection login bypass lab solved](Assignment-05-SQLi-Auth-AccessControl-CSRF/06.jpg)
-![2FA simple bypass lab solved](Assignment-05-SQLi-Auth-AccessControl-CSRF/13.jpg)
-![Broken access control lab solved](Assignment-05-SQLi-Auth-AccessControl-CSRF/18.jpg)
-![CSRF lab solved](Assignment-05-SQLi-Auth-AccessControl-CSRF/23.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 01](Assignment-05-SQLi-Auth-AccessControl-CSRF/01.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 02](Assignment-05-SQLi-Auth-AccessControl-CSRF/02.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 03](Assignment-05-SQLi-Auth-AccessControl-CSRF/03.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 04](Assignment-05-SQLi-Auth-AccessControl-CSRF/04.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 05](Assignment-05-SQLi-Auth-AccessControl-CSRF/05.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 06](Assignment-05-SQLi-Auth-AccessControl-CSRF/06.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 07](Assignment-05-SQLi-Auth-AccessControl-CSRF/07.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 08](Assignment-05-SQLi-Auth-AccessControl-CSRF/08.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 09](Assignment-05-SQLi-Auth-AccessControl-CSRF/09.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 10](Assignment-05-SQLi-Auth-AccessControl-CSRF/10.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 11](Assignment-05-SQLi-Auth-AccessControl-CSRF/11.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 12](Assignment-05-SQLi-Auth-AccessControl-CSRF/12.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 13](Assignment-05-SQLi-Auth-AccessControl-CSRF/13.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 14](Assignment-05-SQLi-Auth-AccessControl-CSRF/14.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 15](Assignment-05-SQLi-Auth-AccessControl-CSRF/15.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 16](Assignment-05-SQLi-Auth-AccessControl-CSRF/16.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 17](Assignment-05-SQLi-Auth-AccessControl-CSRF/17.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 18](Assignment-05-SQLi-Auth-AccessControl-CSRF/18.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 19](Assignment-05-SQLi-Auth-AccessControl-CSRF/19.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 20](Assignment-05-SQLi-Auth-AccessControl-CSRF/20.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 21](Assignment-05-SQLi-Auth-AccessControl-CSRF/21.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 22](Assignment-05-SQLi-Auth-AccessControl-CSRF/22.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 23](Assignment-05-SQLi-Auth-AccessControl-CSRF/23.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 24](Assignment-05-SQLi-Auth-AccessControl-CSRF/24.jpg)
+![Assignment-05-SQLi-Auth-AccessControl-CSRF screenshot 25](Assignment-05-SQLi-Auth-AccessControl-CSRF/25.jpg)
 
 </details>
 
@@ -208,8 +253,9 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![Nmap Live Host Discovery room completed](Assignment-06-Nmap-Metasploit/01.jpg)
-![Metasploit Introduction room completed](Assignment-06-Nmap-Metasploit/03.jpg)
+![Assignment-06-Nmap-Metasploit screenshot 01](Assignment-06-Nmap-Metasploit/01.jpg)
+![Assignment-06-Nmap-Metasploit screenshot 02](Assignment-06-Nmap-Metasploit/02.jpg)
+![Assignment-06-Nmap-Metasploit screenshot 03](Assignment-06-Nmap-Metasploit/03.jpg)
 
 </details>
 
@@ -226,8 +272,9 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![Basic Pentesting room completed](Assignment-07-Linux-PrivEsc-Pentesting/01.jpg)
-![Linux Privilege Escalation room completed](Assignment-07-Linux-PrivEsc-Pentesting/02.jpg)
+![Assignment-07-Linux-PrivEsc-Pentesting screenshot 01](Assignment-07-Linux-PrivEsc-Pentesting/01.jpg)
+![Assignment-07-Linux-PrivEsc-Pentesting screenshot 02](Assignment-07-Linux-PrivEsc-Pentesting/02.jpg)
+![Assignment-07-Linux-PrivEsc-Pentesting screenshot 03](Assignment-07-Linux-PrivEsc-Pentesting/03.jpg)
 
 </details>
 
@@ -245,9 +292,17 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![Android UnCrackable Level 1 decrypted message](Assignment-08-09-Android-Mobile-Hacking/01.jpg)
-![Android UnCrackable Level 2 libfoo.so analysis](Assignment-08-09-Android-Mobile-Hacking/05.jpg)
-![r2pay white-box PIN flag decoded](Assignment-08-09-Android-Mobile-Hacking/10.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 01](Assignment-08-09-Android-Mobile-Hacking/01.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 02](Assignment-08-09-Android-Mobile-Hacking/02.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 03](Assignment-08-09-Android-Mobile-Hacking/03.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 04](Assignment-08-09-Android-Mobile-Hacking/04.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 05](Assignment-08-09-Android-Mobile-Hacking/05.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 06](Assignment-08-09-Android-Mobile-Hacking/06.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 07](Assignment-08-09-Android-Mobile-Hacking/07.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 08](Assignment-08-09-Android-Mobile-Hacking/08.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 09](Assignment-08-09-Android-Mobile-Hacking/09.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 10](Assignment-08-09-Android-Mobile-Hacking/10.jpg)
+![Assignment-08-09-Android-Mobile-Hacking screenshot 11](Assignment-08-09-Android-Mobile-Hacking/11.jpg)
 
 </details>
 
@@ -262,8 +317,12 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![iOS UnCrackable Level 1 IPA extraction](Assignment-10-iOS-UnCrackable/02.jpg)
-![iOS UnCrackable Level 1 decoded flag](Assignment-10-iOS-UnCrackable/06.jpg)
+![Assignment-10-iOS-UnCrackable screenshot 01](Assignment-10-iOS-UnCrackable/01.jpg)
+![Assignment-10-iOS-UnCrackable screenshot 02](Assignment-10-iOS-UnCrackable/02.jpg)
+![Assignment-10-iOS-UnCrackable screenshot 03](Assignment-10-iOS-UnCrackable/03.jpg)
+![Assignment-10-iOS-UnCrackable screenshot 04](Assignment-10-iOS-UnCrackable/04.jpg)
+![Assignment-10-iOS-UnCrackable screenshot 05](Assignment-10-iOS-UnCrackable/05.jpg)
+![Assignment-10-iOS-UnCrackable screenshot 06](Assignment-10-iOS-UnCrackable/06.jpg)
 
 </details>
 
@@ -280,8 +339,9 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![Sakura OSINT lab completed](Assignment-11-OSINT-DarkWeb/01.jpg)
-![Intro to Dark Web Operations completed](Assignment-11-OSINT-DarkWeb/03.jpg)
+![Assignment-11-OSINT-DarkWeb screenshot 01](Assignment-11-OSINT-DarkWeb/01.jpg)
+![Assignment-11-OSINT-DarkWeb screenshot 02](Assignment-11-OSINT-DarkWeb/02.jpg)
+![Assignment-11-OSINT-DarkWeb screenshot 03](Assignment-11-OSINT-DarkWeb/03.jpg)
 
 </details>
 
@@ -304,9 +364,13 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![Azure Network Security Groups lab](Assignment-12-Azure-Cloud-Security/01.jpg)
-![Azure RBAC lab](Assignment-12-Azure-Cloud-Security/04.jpg)
-![Attacking ICS Plant lab](Assignment-12-Azure-Cloud-Security/07.jpg)
+![Assignment-12-Azure-Cloud-Security screenshot 01](Assignment-12-Azure-Cloud-Security/01.jpg)
+![Assignment-12-Azure-Cloud-Security screenshot 02](Assignment-12-Azure-Cloud-Security/02.jpg)
+![Assignment-12-Azure-Cloud-Security screenshot 03](Assignment-12-Azure-Cloud-Security/03.jpg)
+![Assignment-12-Azure-Cloud-Security screenshot 04](Assignment-12-Azure-Cloud-Security/04.jpg)
+![Assignment-12-Azure-Cloud-Security screenshot 05](Assignment-12-Azure-Cloud-Security/05.jpg)
+![Assignment-12-Azure-Cloud-Security screenshot 06](Assignment-12-Azure-Cloud-Security/06.jpg)
+![Assignment-12-Azure-Cloud-Security screenshot 07](Assignment-12-Azure-Cloud-Security/07.jpg)
 
 </details>
 
@@ -325,8 +389,11 @@ Mastered data-transmission principles, network architecture/types/topologies/pro
 
 **Proof of work:**
 
-![Linux Server Forensics investigation](Assignment-13-Digital-Forensics/02.jpg)
-![Memory Forensics with Volatility](Assignment-13-Digital-Forensics/04.jpg)
+![Assignment-13-Digital-Forensics screenshot 01](Assignment-13-Digital-Forensics/01.jpg)
+![Assignment-13-Digital-Forensics screenshot 02](Assignment-13-Digital-Forensics/02.jpg)
+![Assignment-13-Digital-Forensics screenshot 03](Assignment-13-Digital-Forensics/03.jpg)
+![Assignment-13-Digital-Forensics screenshot 04](Assignment-13-Digital-Forensics/04.jpg)
+![Assignment-13-Digital-Forensics screenshot 05](Assignment-13-Digital-Forensics/05.jpg)
 
 </details>
 
@@ -341,7 +408,7 @@ Investigated a simulated corporate espionage case involving a stolen file ("b4dm
 
 **Proof of work:**
 
-![Forensics Case B4DM755 investigation](Assignment-14-Forensics-Case-B4DM755/01.jpg)
+![Assignment-14-Forensics-Case-B4DM755 screenshot 01](Assignment-14-Forensics-Case-B4DM755/01.jpg)
 
 </details>
 
@@ -364,12 +431,14 @@ Investigated a simulated corporate espionage case involving a stolen file ("b4dm
 
 **Proof of work:**
 
-![CTF lab environment setup](Final-CTF-Report/01.jpg)
-![Nmap port and service enumeration](Final-CTF-Report/02.jpg)
-![Anonymous FTP loot retrieval](Final-CTF-Report/03.jpg)
-![SSH foothold as ohughes](Final-CTF-Report/04.jpg)
-![Privilege escalation testing](Final-CTF-Report/05.jpg)
-![User flag captured](Final-CTF-Report/06.jpg)
+![Final-CTF-Report screenshot 01](Final-CTF-Report/01.jpg)
+![Final-CTF-Report screenshot 02](Final-CTF-Report/02.jpg)
+![Final-CTF-Report screenshot 03](Final-CTF-Report/03.jpg)
+![Final-CTF-Report screenshot 04](Final-CTF-Report/04.jpg)
+![Final-CTF-Report screenshot 05](Final-CTF-Report/05.jpg)
+![Final-CTF-Report screenshot 06](Final-CTF-Report/06.jpg)
+![Final-CTF-Report screenshot 07](Final-CTF-Report/07.jpg)
+![Final-CTF-Report screenshot 08](Final-CTF-Report/08.jpg)
 
 </details>
 
@@ -377,16 +446,24 @@ Investigated a simulated corporate espionage case involving a stolen file ("b4dm
 
 ## 🎓 What This Internship Taught Me
 
-If you're a fresher or fellow intern reading this, here's the honest takeaway — not just the tools, but how this changed the way I think about security.
+If you're a fresher or fellow intern reading this, here's what each part of the internship actually taught me, in plain words — not just a list of tools.
 
-- **Breaking something teaches more than reading about it.** Thirty lines of theory on SQL injection never stuck the way that one moment did — watching `administrator'--` actually walk me past a login screen. The internship's structure (lab → exploit → reflect → document) is what made each concept permanent instead of forgettable.
-- **Every vulnerability class follows the same root cause.** SQLi, CSRF, broken access control, prompt injection, request smuggling — on the surface they look unrelated, but almost every one came down to the same failure: **the backend trusted something it should have verified** (a parameter, a token, a request method, a natural-language instruction). Once that clicked, new/unfamiliar vulnerability types stopped feeling random.
-- **Enumeration beats assumption, every single time.** Whether it was Bandit, a boot2root box, or an Android APK — the labs I "got stuck" on were almost always solved by enumerating more carefully (`find`, `ls -la`, Gobuster, JADX-GUI), not by a clever exploit. Patience and thoroughness mattered more than memorized commands.
-- **Security spans way more than "hacking."** This program forced me out of a pure web-app mindset into mobile reverse engineering, cloud IAM/RBAC, industrial control systems (ICS/Modbus), and digital forensics — and showed how differently "secure" is defined in each of those worlds.
-- **Writing it up is part of the job.** Reflecting on *why* an exploit worked (not just that it worked) and documenting it clearly is exactly what a real pentest report or incident write-up demands. Treating every lab like it needed a professional report, from day one, was the most transferable habit from this entire internship.
-- **A public, documented portfolio is worth building early.** As a fresher with no "real" job experience yet, this repo — real labs, real screenshots, real reflections — is tangible proof of capability that a resume bullet point alone can't give you. If you're starting out: document everything as you go, you'll thank yourself later.
+- **Assignment-1 (Cybersecurity & Linux Fundamentals):** Every advanced attack later in this internship was really just these basics applied — the command line, file systems, and "what is a threat" are the foundation everything else sits on.
+- **Assignment-2 (AI Agent / LLM Security):** AI systems can be talked into things the same way people can be socially engineered — if you rephrase a request cleverly enough, you can walk straight past a filter that blocks the obvious version.
+- **Assignment-3 (Recon & OSINT):** Most of an attack happens before you touch the target at all. Patient, quiet information-gathering tells you where to look long before any exploit is needed.
+- **Assignment-4 (HTTP Request Smuggling & Burp Repeater):** Two systems that don't fully agree on how to read the same request is a real, exploitable gap — not just a theoretical edge case.
+- **Assignment-5 (SQLi, Auth, Access Control & CSRF):** Almost every web vulnerability comes down to one idea — the server trusted something from the user's side that it should have verified itself.
+- **Assignment-6 (Nmap & Metasploit):** Knowing what's actually running on a target, and how to use a structured framework to act on that, is what separates a guess from a real pentest.
+- **Assignment-7 (Linux Privilege Escalation):** Getting in is only step one. Real impact comes from what you can escalate to afterward, and that usually hides in small misconfigurations, not exotic exploits.
+- **Assignment-8 & 9 (Android Security):** Mobile apps hide their secrets in compiled code, not plain sight — reverse engineering is a patience game of reading what the app is really doing, layer by layer.
+- **Assignment-10 (iOS Security):** The same reverse-engineering mindset applies across platforms — once you understand how to trace logic in one mobile OS, it transfers to the next.
+- **Assignment-11 (Advanced OSINT & Dark Web):** Open information adds up fast — small, individually harmless details can be pieced together into a full picture of a person or organization.
+- **Assignment-12 (Azure Cloud Security):** Cloud security is mostly about identity and permissions, not firewalls — who can do what, and how tightly that's scoped, matters more than almost anything else.
+- **Assignment-13 (Digital Forensics):** Evidence has to be handled carefully and proven untampered — a great finding is worthless if the process that found it can't be trusted.
+- **Assignment-14 (Forensics Case B4DM755):** Investigating a real-feeling incident end-to-end is very different from solving an isolated lab — it's about building a timeline and a story, not just finding one flag.
+- **Final CTF (Boot2Root):** Everything comes together here — recon, enumeration, exploitation, and privilege escalation aren't separate skills, they're one continuous process from first scan to root flag.
 
-If you're an intern or fresher working through similar labs — keep a repo like this from assignment one. It's one of the best things you can show a recruiter.
+Taken together, this internship moved me from knowing individual security concepts to actually thinking like someone who can assess a system end to end — and from doing labs quietly to documenting and presenting the work the way a real job would expect. If you're an intern or fresher working through similar labs — keep a repo like this from assignment one. It's one of the best things you can show a recruiter.
 
 ---
 
